@@ -83,7 +83,7 @@ number of addresses : 100
 number of reads : 60
 number of hits : 75
 number of misses : 25
-raedhits : 45
+readhits : 45
 writehits : 30
 75
 ```
