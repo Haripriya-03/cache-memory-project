@@ -41,33 +41,10 @@ Cache-Memory-Simulator/
 └── README.md      # Project documentation
 ```
 
-## 🚀 How to Run
-
-### 1. Clone the repository
-
-```bash
-git clone <your-repository-url>
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd Cache-Memory-Simulator
-```
-
-### 3. Compile the C++ program
-
-```bash
-g++ main.cpp -o cache_simulator
-```
-
-### 4. Run the program
 
 ```bash
 ./cache_simulator
 ```
-
-**Note:** Make sure `input1.txt` is present in the same directory as the executable.
 
 ## 📥 Input Format
 
